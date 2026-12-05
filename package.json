@@ -1,0 +1,14 @@
+{
+  "name": "solana-pulse-analytics",
+  "version": "1.0.0",
+  "description": "Solana Launchpad Survival Study, Narrative Capital Rotation Tracker & Embeddable Daily Market Recap Generator — powered by CoinGecko / GeckoTerminal Onchain API + Solana Mainnet RPC.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/analytics.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}

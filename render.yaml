@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: solana-pulse-analytics
+    env: node
+    plan: free
+    buildCommand: npm test
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: SOLANA_RPC_URL
+        value: https://api.mainnet-beta.solana.com
